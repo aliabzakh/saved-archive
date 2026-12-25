@@ -1,0 +1,17 @@
+# Personal Instagram data: keep out of any public repo
+raw/
+app/data/posts.json
+app/data/lists.json
+app/covers/
+source/
+build/out/
+tests/shots/
+__pycache__/
+.env
+reference/
+marks.db*
+.venv/
+obsidian/
+CLAUDE.md
+.claude/
+.DS_Store
